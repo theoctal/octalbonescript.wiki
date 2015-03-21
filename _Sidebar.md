@@ -5,3 +5,13 @@
 **[PinMode](https://github.com/theoctal/octalbonescript/wiki/PinMode)**
 
 **[Digital](https://github.com/theoctal/octalbonescript/wiki/Digital)**
+
+**[Analog](https://github.com/theoctal/octalbonescript/wiki/Analog)**
+
+**[Interrupts](https://github.com/theoctal/octalbonescript/wiki/Interrupts)**
+
+**[Serial Port](https://github.com/theoctal/octalbonescript/wiki/Serial-Port)**
+
+**[I2C Port](https://github.com/theoctal/octalbonescript/wiki/I2C-Port)**
+
+**[Watchdog Timer](https://github.com/theoctal/octalbonescript/wiki/Watchdog-Timer)**
