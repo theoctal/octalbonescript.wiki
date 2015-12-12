@@ -8,6 +8,8 @@
 
 **[Analog](https://github.com/theoctal/octalbonescript/wiki/Analog)**
 
+**[Load/Unload Cape](https://github.com/theoctal/octalbonescript/wiki/Load-Unload-Cape)**
+
 **[Interrupts](https://github.com/theoctal/octalbonescript/wiki/Interrupts)**
 
 **[Serial Port](https://github.com/theoctal/octalbonescript/wiki/Serial-Port)**
