@@ -25,3 +25,5 @@ b.unloadCape('cape-univ-hdmi'); // this will unload HDMI cape and free its pins 
 ```
 
 Please note OBS loads ```cape-univ-hdmi``` and ```cape-universaln``` automatically during startup to make most of the pins available for use as GPIO.
+
+These functions are only available on OctalBoneScript V1.1.x and above.
