@@ -37,6 +37,6 @@ b.serial.open('/dev/tty01', {}, function(data){
 ## serial.parsers
 - same as parsers provided by serialport library. Documentation for the same is here: https://github.com/voodootikigod/node-serialport#parsers
 
-## serial.enable(path, callback)
-- this is optional function provided to just enable serialport on BeagleBone. It does not open port ut just performs pinMode on respective pins
+## serial.enable(path, callback[error|null])
+- this is optional function provided to just enable serialport on BeagleBone. It does not open the port it just performs pinMode on respective pins.  This enables you to use the serial port with other applications.
 - path argument is same as ```serial.open```.
