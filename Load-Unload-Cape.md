@@ -28,7 +28,8 @@ Please note OBS loads ```cape-univ-hdmi``` and ```cape-universaln``` automatical
 
 These functions are only available on OctalBoneScript V1.1.x and above.
 
-**Don't auto-load capes**
+## Don't auto-load capes
+
 By default octalbonescript will load the ```cape-universaln```, ```cape-univ-hdmi```, and ```BB-ADC``` capes when you use ```require('octalbonescript')```.  This takes a little time (a few seconds) and may load capes you don't need or conflict with other capes you wish to load.
 
 Adding ```AUTO_LOAD_CAPE=0``` as an environment parameter will stop the auto loading of capes.  However, you can still manually load and unload the capes you want.  See the example below on how to start node without automatically loading capes. 
